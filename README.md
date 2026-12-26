@@ -1,16 +1,67 @@
-# React + Vite
+# FileSure – CIN Checker
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+FileSure is a web-based tool that validates Indian Corporate Identification Numbers (CIN) and Limited Liability Partnership Identification Numbers (LLPIN).
 
-Currently, two official plugins are available:
+It helps users check identifier formats, understand company details, and process multiple identifiers at once.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Validate multiple CINs and LLPINs in one submission.
+- Identify valid and invalid formats.
+- Extract entity type and listing status.
+- Identify state and incorporation year from CIN.
+- Display company type.
+- Show validation errors for incorrect identifiers.
+- View total, valid, and invalid identifier summaries.
+- Export validation results as a CSV file.
+- Responsive and user-friendly interface.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the Oxlint configuration
+- React
+- JavaScript
+- Vite
+- CSS
+- Lucide React
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/kaurashi/cin-checker.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd cin-checker
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## Production Build
+
+```bash
+npm run build
+```
+
+## Important Note
+
+FileSure performs format-based validation and extracts information encoded in the identifier. It does not verify the actual registration status or existence of a company against the MCA database.
+
+## Author
+
+Ashmeet Kaur
+
+GitHub: https://github.com/kaurashi
